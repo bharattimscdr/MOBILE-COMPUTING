@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- This file defines a custom shape: a green rectangle with rounded corners! -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+
+    <!-- 1. SOLID COLOR: This sets the background color of our shape -->
+    <solid android:color="#4CAF50" /> <!-- A nice shade of green -->
+
+    <!-- 2. CORNERS: This is the important part for the "different shape" -->
+    <corners android:radius="32dp" /> <!-- We make the corners very rounded, like a pill -->
+
+    <!-- 3. PADDING: Adds space inside the shape, so text doesn't touch the edges -->
+    <padding
+        android:left="16dp"
+        android:top="8dp"
+        android:right="16dp"
+        android:bottom="8dp" />
+</shape>

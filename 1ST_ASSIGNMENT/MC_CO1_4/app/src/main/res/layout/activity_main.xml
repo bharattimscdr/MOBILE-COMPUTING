@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".MainActivity">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="TableLayout Application"
+        android:gravity="center"
+        android:textColor="#FFFFFF"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:background="#6A1B9A"
+        android:paddingTop="10dp"
+        android:paddingBottom="10dp"
+        android:layout_marginBottom="20dp"
+        />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="ICC Ranking of Players"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginBottom="10dp"
+        />
+
+    <TableLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:stretchColumns="*"
+        android:paddingLeft="16dp"
+        android:paddingRight="16dp">
+
+        <TableRow
+            android:background="#558B2F"
+            android:padding="8dp">
+
+            <TextView
+                android:text="Rank"
+                android:textColor="#FFFFFF"
+                android:textStyle="bold"
+                android:gravity="center" />
+
+            <TextView
+                android:text="Player"
+                android:textColor="#FFFFFF"
+                android:textStyle="bold"
+                android:gravity="start" />
+
+            <TextView
+                android:text="Team"
+                android:textColor="#FFFFFF"
+                android:textStyle="bold"
+                android:gravity="center" />
+
+            <TextView
+                android:text="Points"
+                android:textColor="#FFFFFF"
+                android:textStyle="bold"
+                android:gravity="end" />
+
+        </TableRow>
+
+        <TableRow
+            android:paddingTop="12dp"
+            android:paddingBottom="12dp">
+
+            <TextView
+                android:text="1"
+                android:gravity="center"
+                android:textSize="16sp" />
+
+            <TextView
+                android:text="Virat Kohli"
+                android:gravity="start"
+                android:textSize="16sp" />
+
+            <TextView
+                android:text="IND"
+                android:gravity="center"
+                android:textSize="16sp" />
+
+            <TextView
+                android:text="895"
+                android:gravity="end"
+                android:textSize="16sp" />
+
+        </TableRow>
+
+        <TableRow
+            android:paddingTop="12dp"
+            android:paddingBottom="12dp">
+
+            <TextView
+                android:text="2"
+                android:gravity="center"
+                android:textSize="16sp" />
+
+            <TextView
+                android:text="Rohit Sharma"
+                android:gravity="start"
+                android:textSize="16sp" />
+
+            <TextView
+                android:text="IND"
+                android:gravity="center"
+                android:textSize="16sp" />
+
+            <TextView
+                android:text="863"
+                android:gravity="end"
+                android:textSize="16sp" />
+
+        </TableRow>
+
+    </TableLayout>
+
+</LinearLayout>

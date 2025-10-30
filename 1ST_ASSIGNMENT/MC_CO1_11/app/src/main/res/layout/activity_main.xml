@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- We use a LinearLayout to stack the controls one on top of the other -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="20dp"
+    android:gravity="center_horizontal"
+    tools:context=".MainActivity">
+
+    <!-- 1. TITLE TEXT -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Practical 11: Control Shapes Demo"
+        android:textSize="20sp"
+        android:textColor="@android:color/black"
+        android:textStyle="bold"
+        android:layout_marginBottom="24dp"/>
+
+    <!-- 2. STANDARD RECTANGULAR BUTTON (Default Shape) -->
+    <Button
+        android:id="@+id/standard_button"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Standard Button (Rectangle)"
+        android:onClick="onControlClick"
+        android:layout_marginBottom="16dp"/>
+
+    <!-- 3. CUSTOM SHAPED BUTTON (Pill/Rounded Shape) -->
+    <Button
+        android:id="@+id/shaped_button"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:background="@drawable/rounded_button"
+        android:text="Custom Shaped Button (Pill)"
+        android:textColor="@android:color/white"
+        android:onClick="onControlClick"
+        android:layout_marginBottom="24dp"/>
+
+    <!-- 4. CHECKBOX (Square/Box Shape) -->
+    <CheckBox
+        android:id="@+id/checkbox_control"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Checkbox Control (Square)"
+        android:onClick="onControlClick"
+        android:layout_marginBottom="16dp"/>
+
+    <!-- 5. SWITCH (Track/Slider Shape) -->
+    <Switch
+        android:id="@+id/switch_control"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Switch Control (Slider)"
+        android:onClick="onControlClick"
+        android:layout_marginBottom="16dp"/>
+
+    <!-- 6. RADIO BUTTONS (Circular/Dot Shape) -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Radio Group (Circular/Dot Shape):"
+        android:textStyle="italic"
+        android:layout_marginTop="8dp"/>
+
+    <RadioGroup
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <RadioButton
+            android:id="@+id/radio_option_a"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Option A"
+            android:onClick="onControlClick"/>
+
+        <RadioButton
+            android:id="@+id/radio_option_b"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Option B"
+            android:onClick="onControlClick"/>
+    </RadioGroup>
+
+</LinearLayout>

@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="20dp"
+    android:background="#F5F5F5"
+    tools:context=".MainActivity">
+
+    <!-- 1. TITLE TEXT -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Practical 6: Custom Treat Maker"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="#303F9F"
+        android:gravity="center"
+        android:layout_marginBottom="24dp" />
+
+    <!-- 2. RADIO BUTTONS (Choose only one Base Color) -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="1. Choose ONE Base Color:"
+        android:textSize="18sp"
+        android:textStyle="italic"
+        android:textColor="#333333"
+        android:layout_marginBottom="8dp"/>
+
+    <RadioGroup
+        android:id="@+id/colorRadioGroup"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:gravity="center"
+    android:padding="8dp"
+    android:background="@android:color/white"
+    android:layout_marginBottom="20dp">
+
+    <RadioButton
+        android:id="@+id/radioRed"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Red Base"
+        android:checked="true"
+        android:buttonTint="#FF4444"
+        android:layout_marginEnd="16dp" />
+
+    <RadioButton
+        android:id="@+id/radioBlue"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Blue Base"
+        android:buttonTint="#33B5E5"
+        android:layout_marginEnd="16dp" />
+
+    <RadioButton
+        android:id="@+id/radioGreen"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Green Base"
+        android:buttonTint="#99CC00" />
+</RadioGroup>
+
+    <!-- 3. CHECKBOXES (Select multiple Toppings) -->
+<TextView
+android:layout_width="match_parent"
+android:layout_height="wrap_content"
+android:text="2. Select ANY Extra Toppings (or none):"
+android:textSize="18sp"
+android:textStyle="italic"
+android:textColor="#333333"
+android:layout_marginBottom="8dp"/>
+
+<LinearLayout
+android:layout_width="match_parent"
+android:layout_height="wrap_content"
+android:orientation="vertical"
+android:padding="8dp"
+android:background="@android:color/white"
+android:layout_marginBottom="20dp">
+
+<CheckBox
+    android:id="@+id/checkSprinkles"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:text="Sprinkles"
+    android:buttonTint="#FFBB33"/>
+
+<CheckBox
+    android:id="@+id/checkNuts"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:text="Chopped Nuts"
+    android:buttonTint="#AA66CC"/>
+
+<CheckBox
+    android:id="@+id/checkCherry"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:text="Cherry on Top"
+    android:buttonTint="#CC0000"/>
+</LinearLayout>
+
+    <!-- 4. BUTTON (Trigger the action) -->
+<Button
+android:id="@+id/btnSubmit"
+android:layout_width="match_parent"
+android:layout_height="wrap_content"
+android:text="Create My Treat!"
+android:backgroundTint="#FF8800"
+android:textColor="@android:color/white"
+android:textSize="18sp"
+android:padding="12dp"
+android:layout_marginBottom="20dp"/>
+
+    <!-- 5. RESULT DISPLAY (Output) -->
+<TextView
+android:id="@+id/resultTextView"
+android:layout_width="match_parent"
+android:layout_height="wrap_content"
+android:text="Your custom treat order will show up here."
+android:textSize="16sp"
+android:textColor="#000000"
+android:padding="12dp"
+android:background="#E0E0E0"
+android:gravity="center" />
+
+    </LinearLayout>

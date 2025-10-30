@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:gravity="center_horizontal"
+    tools:context=".MainActivity">
+
+    <!-- The Title Text -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Image Magic App"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="24dp"
+        android:textColor="#333333"
+        />
+
+    <!-- 1. THE PICTURE (ImageView) -->
+    <!-- This is where our image will show up. We gave it an ID so the Java 'brain' can find it. -->
+    <ImageView
+        android:id="@+id/image_view_target"
+        android:layout_width="200dp"
+        android:layout_height="200dp"
+        android:scaleType="fitCenter"
+        android:src="@drawable/android_logo"
+        android:contentDescription="Image to perform operations on"
+        android:layout_gravity="center"
+        android:layout_marginBottom="32dp"
+        android:background="#f0f0f0"
+        android:padding="8dp"
+        />
+
+    <!-- A container to hold all the buttons neatly in a row -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="8dp"
+        android:background="#DDDDFF"
+        android:layout_marginTop="16dp"
+        android:gravity="center">
+
+        <!-- First Row of Buttons -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center"
+            android:layout_marginBottom="12dp">
+
+            <!-- 2. ROTATE BUTTON -->
+            <Button
+                android:id="@+id/button_rotate"
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:layout_height="wrap_content"
+                android:text="Spin (Rotate)"
+                android:layout_marginEnd="8dp"
+                android:backgroundTint="#4CAF50"
+                />
+
+            <!-- 3. EXPAND BUTTON -->
+            <Button
+                android:id="@+id/button_expand"
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:layout_height="wrap_content"
+                android:text="Grow (Expand)"
+                android:backgroundTint="#2196F3"
+                />
+        </LinearLayout>
+
+        <!-- Second Row of Buttons -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center">
+
+            <!-- 4. SHRINK BUTTON -->
+            <Button
+                android:id="@+id/button_shrink"
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:layout_height="wrap_content"
+                android:text="Shrink"
+                android:layout_marginEnd="8dp"
+                android:backgroundTint="#FF9800"
+                />
+
+            <!-- 5. MOVE BUTTON -->
+            <Button
+                android:id="@+id/button_move"
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:layout_height="wrap_content"
+                android:text="Slide (Move)"
+                android:backgroundTint="#F44336"
+                />
+        </LinearLayout>
+
+    </LinearLayout>
+</LinearLayout>

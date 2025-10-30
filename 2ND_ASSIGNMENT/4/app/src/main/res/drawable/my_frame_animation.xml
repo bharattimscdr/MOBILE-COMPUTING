@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The animation-list is the root element for frame-by-frame animation. -->
+<animation-list xmlns:android="http://schemas.android.com/apk/res/android"
+    android:oneshot="false">
+    <!--
+    android:oneshot="false" means the animation will loop forever.
+    Set to "true" if you want it to play only once.
+    -->
+
+    <!-- Frame 1: Points to your actual file named 'frame1.xml' -->
+    <item android:drawable="@drawable/frame1" android:duration="2000" />
+
+    <!-- Frame 2: Points to your actual file named 'frame2.xml' -->
+    <item android:drawable="@drawable/frame2" android:duration="2000" />
+
+    <!-- Frame 3: Points to your actual file named 'frame3.xml' -->
+    <item android:drawable="@drawable/frame3" android:duration="2000" />
+
+    <!-- The animation cycles back to Frame 1 automatically if 'oneshot' is false. -->
+
+</animation-list>
